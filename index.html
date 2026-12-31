@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Nyimbo za Kristo Kitabu Kikuu &amp; Shule ya Sabato</title>
+  <meta name="description" content="426 chants complets (Kitabu Kikuu &amp; Kitabu Kidogo), 404 audios hors-ligne, 405 partitions HD, École du Sabbat officielle avec voix IA et leçons PowerPoint." />
+  <meta name="application-name" content="Nyimbo za Kristo Kitabu Kikuu &amp; Shule ya Sabato" />
+  <meta name="theme-color" content="#143461" id="meta-theme-color" />
+
+  <!-- iOS / iPadOS PWA tags -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Nyimbo za Kristo" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png" />
+
+  <!-- Icons & Manifest -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/favicon-32.png" />
+  <link rel="manifest" href="./manifest.json" />
+
+  <!-- Optional web fonts (graceful fallback offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/theme.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top App Bar -->
+    <header id="topbar" class="topbar" role="banner">
+      <div class="topbar-inner">
+        <div class="topbar-left">
+          <button id="btn-nav-left" class="icon-btn" aria-label="Menu">
+            <span class="material-icon" id="nav-left-icon">☰</span>
+          </button>
+          <div class="topbar-titles" id="topbar-titles">
+            <h1 id="topbar-title" class="topbar-title">Nyimbo za Kristo</h1>
+            <p id="topbar-subtitle" class="topbar-subtitle">Kitabu Kikuu &amp; Shule ya Sabato • SDA</p>
+          </div>
+        </div>
+        <div id="topbar-actions" class="topbar-actions"></div>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Viewport -->
+    <main id="main-content" class="main-content" role="main" tabindex="-1">
+      <div class="boot-loader">
+        <img src="./assets/images/app_brand_icon.png" alt="Nyimbo za Kristo" class="boot-logo" />
+        <p class="boot-title">Nyimbo za Kristo</p>
+        <p class="boot-sub">Kitabu Kikuu &amp; Shule ya Sabato</p>
+        <div class="spinner"></div>
+      </div>
+    </main>
+
+    <!-- Floating Audio Bar for Sabbath School (injected when active) -->
+    <div id="ss-floating-audio" class="ss-floating-audio hidden" aria-live="polite"></div>
+
+    <!-- Side Navigation Drawer -->
+    <div id="drawer-backdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+    <aside id="drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-label="Menu">
+      <div id="drawer-content"></div>
+    </aside>
+
+    <!-- Global Modal Container -->
+    <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true"></div>
+
+    <!-- Saturday Falling Flowers Overlay -->
+    <canvas id="sabbath-flowers" class="sabbath-flowers hidden" aria-hidden="true"></canvas>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </div>
+
+  <!-- Apply saved theme before module loads to eliminate flash -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("nzk_theme") || "system";
+        var dark = t === "dark" || (t === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+        var meta = document.getElementById("meta-theme-color");
+        if (meta) meta.setAttribute("content", dark ? "#112038" : "#143461");
+      } catch (e) {}
+    })();
+  </script>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

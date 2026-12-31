@@ -1,0 +1,7 @@
+dev_server.py
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+audit_*.png
+test_*.mjs

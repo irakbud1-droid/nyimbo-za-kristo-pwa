@@ -1,0 +1,59 @@
+{
+  "name": "Nyimbo za Kristo Kitabu Kikuu & Shule ya Sabato",
+  "short_name": "Nyimbo za Kristo",
+  "description": "426 chants complets (Kitabu Kikuu & Kitabu Kidogo), 404 audios hors-ligne, 405 partitions HD, École du Sabbat officielle avec voix IA et leçons PowerPoint.",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0D131F",
+  "theme_color": "#143461",
+  "lang": "fr",
+  "categories": ["music", "books", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Nyimbo za Kristo (426 chants)",
+      "short_name": "Cantiques",
+      "url": "./#/hymns",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "École du Sabbat",
+      "short_name": "ÉDS",
+      "url": "./#/sabbath-school",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "PowerPoint • École du Sabbat",
+      "short_name": "PowerPoint",
+      "url": "./#/powerpoint",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
